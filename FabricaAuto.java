@@ -1,7 +1,6 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-package com.mycompany.fabricaauto;
 
 /**
  *
@@ -12,13 +11,15 @@ public class FabricaAuto {
     public static void main(String[] args) {
         Carro carro1 = new Carro("Preto", "MJC-2008", "Mustang"); 
         
-        // Neste campo vai aparacer as informaçoes do modelo do veiculo.
+        // Neste campo vai aparecer as informações do modelo do veiculo.
         carro1.modelo();
         //=============================================================
         
         // Neste campo vai informar se o veiculo está aberto ou nao e se tem teto solar.
         carro1.abrirFechar();
         carro1.abrirFechar();
+        carro1.setTetoSolar(1); // para definir se vai ter teto solar ou nao digite: 0 para nao ter e 1 para ter.
+        carro1.abrirFecharTetoSolar();
         carro1.abrirFecharTetoSolar();
         //=============================================================
        
@@ -29,14 +30,14 @@ public class FabricaAuto {
         
         Carro carro2 = new Carro("vermelho", "MKC-2008", "Ferrari"); 
         
-        // Neste campo vai aparacer as informaçoes do modelo do veiculo.
+        // Neste campo vai aparecer as informações do modelo do veiculo.
         carro2.modelo();
         //=============================================================
         
         // Neste campo vai informar se o veiculo está aberto ou nao e se tem teto solar.
         carro2.abrirFechar();
         carro2.abrirFechar();
-        carro2.setTetoSolar(0); // para definir se vai ter teto solar ou nao digite: 0 para nao ter e 1 sim para ter. 
+        carro2.setTetoSolar(0); // para definir se vai ter teto solar ou nao digite: 0 para nao ter e 1 para ter. 
         carro2.abrirFecharTetoSolar();
         //=============================================================
        
@@ -48,10 +49,10 @@ public class FabricaAuto {
        
         Moto moto1 = new Moto("branco", "LVY-0910", "FAZER");
         
-        // Neste campo vai aparacer as informaçoes do modelo do veiculo e informações adicionais.
+        // Neste campo vai aparecer as informações do modelo do veiculo e informações adicionais.
         moto1.modelo();
         moto1.bau();
-        moto1.TemAbs(0);
+        moto1.temAbs(0);
         moto1.freioAbs();
         //=============================================================
     
@@ -64,11 +65,11 @@ public class FabricaAuto {
         
         Moto moto2 = new Moto("Azul", "LIV-1010", "MT09");
         
-        // Neste campo vai aparacer as informaçoes do modelo do veiculo e informações adicionais.
+        // Neste campo vai aparecer as informações do modelo do veiculo e informações adicionais.
         moto2.modelo();
-        moto2.temBau(1); // para definir se vai ter bau ou nao digite: 0 para nao ter e 1 sim para ter. 
+        moto2.temBau(1); // para definir se vai ter bau ou nao digite: 0 para nao ter e 1 para ter. 
         moto2.bau();
-        moto2.TemAbs(1);
+        moto2.temAbs(1);
         moto2.freioAbs();
         //==============================================================
 

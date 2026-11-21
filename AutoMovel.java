@@ -2,7 +2,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.mycompany.fabricaauto;
 
 /**
  *
@@ -25,7 +24,7 @@ public class AutoMovel {
 
     public void ligar() {
         this.ligado = 1;
-        System.out.println("O Motor do veiculo foi ligado.");
+        System.out.println("O motor do veiculo foi ligado.");
     }
 
     public void mover() {
@@ -42,7 +41,7 @@ public class AutoMovel {
             emMovimento = 0;
             System.out.println("O veiculo esta parando.");
         } else {
-            System.out.println("O Veiculo esta parado.");
+            System.out.println("O veiculo ja esta parado.");
         }
     }
 }

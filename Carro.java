@@ -2,7 +2,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.mycompany.fabricaauto;
 
 /**
  *
@@ -11,6 +10,7 @@ package com.mycompany.fabricaauto;
 public class Carro extends AutoMovel {
 
     public int tetoSolar;
+    public int tetoSolarAberto;
     public int aberto;
 
     public Carro(String cor, String placa, String modelo) {
@@ -19,9 +19,9 @@ public class Carro extends AutoMovel {
 
     public void modelo() {
         System.out.println("============================================");
-        System.out.println("Carro:" + modelo);
-        System.out.println("Placa:" + placa);
-        System.out.println("Cor:" + cor);
+        System.out.println("Carro: " + modelo);
+        System.out.println("Placa: " + placa);
+        System.out.println("Cor: " + cor);
         System.out.println("============================================");
     }
 
@@ -36,10 +36,14 @@ public class Carro extends AutoMovel {
     }
     
     public void abrirFecharTetoSolar() {
-        if (tetoSolar == 1) {
-            System.out.println("O teto solar esta aberto");
+        if (tetoSolar == 0) {
+            System.out.println("Este carro nao tem teto solar.");
+        } else if (tetoSolarAberto == 0) {
+            tetoSolarAberto = 1;
+            System.out.println("O teto solar esta aberto.");
         } else {
-            System.out.println("Este carro nao tem teto solar");
+            tetoSolarAberto = 0;
+            System.out.println("O teto solar esta fechado.");
         }
     }
 
